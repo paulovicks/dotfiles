@@ -80,6 +80,6 @@ Never commit credentials, tokens, or host-specific configurations to this reposi
 * **Ghostty overrides:** `~/.config/ghostty/local.config`
 
 ### Customization
-* **CLI Tools & Casks:** Edit `Brewfile` and run `brew bundle --file=~/dotfiles/Brewfile --no-lock`.
+* **CLI Tools & Casks:** Edit `Brewfile` and run `brew bundle --file=~/dotfiles/Brewfile`.
 * **Prompt Modules:** Edit `starship/.config/starship.toml` (changes apply immediately on the next prompt).
 * **Terminal Settings:** Edit `ghostty/.config/ghostty/config` and reload with `Cmd+Shift+,` (macOS) or `Ctrl+Shift+,` (Linux).
