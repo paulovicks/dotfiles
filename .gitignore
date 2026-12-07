@@ -1,0 +1,57 @@
+## Operating System Metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+*~
+.directory
+.Trash-*
+
+## Local Machine Overrides (Keep Host-Specific Configs Untracked)
+*.local
+*.local.*
+local.config
+.zshrc.local
+.bashrc.local
+.gitconfig.local
+
+## Secrets, Keys & Credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+id_rsa*
+id_ed25519*
+id_ecdsa*
+known_hosts
+.env
+.env.*
+!.env.example
+*secret*
+*token*
+*credential*
+.netrc
+.aws/credentials
+.kube/config
+
+## Shell & Tool History / Caches
+.zsh_history
+.bash_history
+.lesshst
+.python_history
+.node_repl_history
+*.zwc
+*.bak
+*.swp
+*.swo
+.viminfo
+
+## Editors & IDEs
+.idea/
+.vscode/
+*.sublime-workspace

@@ -1,0 +1,10 @@
+theme = Tokyo Night
+font-family = JetBrainsMono Nerd Font
+font-size = 14
+
+window-inherit-working-directory = true
+cursor-style = block
+cursor-style-blink = false
+
+## Local overrides without tracking
+config-file = ?local.config
