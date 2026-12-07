@@ -64,15 +64,26 @@ ports() {
   esac
 }
 
+## Run dotfiles health check from anywhere
+doctor() {
+  local dotfiles_dir="${DOTFILES_DIR:-$HOME/dotfiles}"
+  local verify_script="${dotfiles_dir}/scripts/verify.sh"
+  if [[ ! -x "${verify_script}" ]]; then
+    echo "Verification script not executable or missing at ${verify_script}" >&2
+    return 1
+  fi
+  "$verify_script"
+}
+
 ## Re-stow dotfiles cleanly from anywhere
 restow() {
   local dotfiles_dir="${DOTFILES_DIR:-$HOME/dotfiles}"
-  if [[ ! -d "$dotfiles_dir" ]]; then
-    echo "Dotfiles directory not found at $dotfiles_dir" >&2
+  if [[ ! -d "${dotfiles_dir}" ]]; then
+    echo "Dotfiles directory not found at ${dotfiles_dir}" >&2
     return 1
   fi
   (
-    cd "$dotfiles_dir" || return 1
+    cd "${dotfiles_dir}" || return 1
     stow -R "$@"
   )
 }
