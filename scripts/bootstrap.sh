@@ -97,7 +97,7 @@ install_brewfile() {
   fi
 
   info "Installing packages from ${BREWFILE}..."
-  brew bundle --file="${BREWFILE}" --no-lock
+  brew bundle --file="${BREWFILE}"
 }
 
 # Stow Dotfiles Packages
