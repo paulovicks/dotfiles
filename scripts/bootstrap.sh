@@ -3,7 +3,7 @@
 # Installs Homebrew, GNU Stow, and Starship (if missing), then stows packages.
 #
 
-set -euo pipefail
+set -e
 
 ## Configuration
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
