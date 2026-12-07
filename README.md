@@ -45,7 +45,7 @@ dotfiles/
 ## Quick Start
 1. Clone the repository:
 ```bash
-git clone [https://github.com/](https://github.com/)paulovicks/dotfiles.git ~/dotfiles
+git clone [https://github.com/paulovicks/dotfiles.git](https://github.com/paulovicks/dotfiles.git) ~/dotfiles
 cd ~/dotfiles
 ```
 2. Preview symlink changes (optional dry run):
