@@ -8,6 +8,7 @@ set -e
 ## Configuration
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DOTFILES_DIR="${DOTFILES_DIR:-$(cd "${SCRIPT_DIR}/.." && pwd)}"
+BREWFILE="${DOTFILES_DIR}/Brewfile"
 
 # Top-level directories in DOTFILES_DIR to stow into $HOME
 PACKAGES=(
@@ -90,13 +91,13 @@ ensure_homebrew() {
 
 ## Brewfile Bundle Installation
 install_brewfile() {
-  if [[ ! -f "$BREWFILE" ]]; then
-    warn "Brewfile not found at $BREWFILE; skipping brew bundle."
+  if [[ ! -f "${BREWFILE}" ]]; then
+    warn "Brewfile not found at ${BREWFILE}; skipping brew bundle."
     return 0
   fi
 
-  info "Installing packages from $BREWFILE..."
-  brew bundle --file="$BREWFILE" --no-lock
+  info "Installing packages from ${BREWFILE}..."
+  brew bundle --file="${BREWFILE}"
 }
 
 # Stow Dotfiles Packages

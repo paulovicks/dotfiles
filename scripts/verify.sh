@@ -3,7 +3,7 @@
 # Health check for Stow symlinks, Ghostty, Starship, and Zsh configuration.
 #
 
-set -Eeuo pipefail
+set -e
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DOTFILES_DIR="${DOTFILES_DIR:-$(cd "${SCRIPT_DIR}/.." && pwd)}"
