@@ -7,7 +7,6 @@ Security updates are applied only to the latest release or active major version 
 | Version | Supported          |
 | ------- | ------------------ |
 | 0.1.0     | :white_check_mark: |
-| < 1.0   | :x:                |
 
 ## Reporting a Vulnerability
 
